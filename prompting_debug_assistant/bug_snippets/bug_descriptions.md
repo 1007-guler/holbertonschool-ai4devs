@@ -1,41 +1,24 @@
-# Bug Snippets – Descriptions
-
 ## Bug 1 – bug1.py
-
-Intended Behavior: Calculate the average of a list of student scores and display the result.
-
-Issue Type: Syntax Error.
-
-Notes: The program contains a missing closing parenthesis in the print statement. This prevents Python from executing the code.
+**Intended Behavior**: Take a list of student scores (`[85, 90, 78, 92, 88]`), calculate their average by summing all numbers and dividing by the total count, and print the result (`The average score is: 86.6`).  
+**Issue Type**: Syntax Error.  
+**Notes**: The `print` statement is missing a closing parenthesis `)`, which prevents Python from executing the code.
 
 ## Bug 2 – bug2.py
-
-Intended Behavior: Calculate the final price of a product after applying a percentage discount.
-
-Issue Type: Logical Error.
-
-Notes: The program adds the discount amount to the original price instead of subtracting it. As a result, the final price is incorrect.
+**Intended Behavior**: Calculate the final price of a product after applying a percentage discount (`20%` off `100`) by subtracting the discount amount from the original price, and display the original price (`100`), discount (`20.0 %`), and final price (`80.0`).  
+**Issue Type**: Logical Error.  
+**Notes**: The function adds `discount_amount` to `price` instead of subtracting it (`price + discount_amount`), producing `120.0` instead of `80.0`.
 
 ## Bug 3 – bug3.js
-
-Intended Behavior: Receive a user object, retrieve the user's name, convert it to uppercase, and display a welcome message.
-
-Issue Type: Runtime Exception.
-
-Notes: The program attempts to access the name property of a null object, causing a TypeError during execution.
+**Intended Behavior**: Receive a user object, retrieve the user's `name` property, convert it to uppercase, and display a welcome message (`Welcome, ALICE!`). Handle `null` inputs safely without crashing.  
+**Issue Type**: Runtime Exception.  
+**Notes**: Passing `null` (`user2`) to `getUserName()` attempts to read `user.name`, throwing a `TypeError` during execution.
 
 ## Bug 4 – bug4.js
-
-Intended Behavior: Print all numbers contained in an array.
-
-Issue Type: Off-by-One Error.
-
-Notes: The loop condition uses <= instead of <. This causes the loop to execute one extra time and attempt to access an array element that does not exist.
+**Intended Behavior**: Iterate through the `numbers` array (`[10, 20, 30, 40, 50]`) from index `0` to `numbers.length - 1` and print all 5 elements under the header `"Printing numbers:"`.  
+**Issue Type**: Off-by-one Error.  
+**Notes**: The loop condition uses `i <= numbers.length` instead of `i < numbers.length`, causing one extra iteration that prints `undefined`.
 
 ## Bug 5 – bug5.java
-
-Intended Behavior: Store a person's age, calculate their age next year, and display both values.
-
-Issue Type: Misuse of Data Types.
-
-Notes: The program attempts to perform arithmetic between a String and an integer. Java does not allow this operation, resulting in a compilation error.
+**Intended Behavior**: Store a person's age (`25`), calculate their age next year (`26`) using integer addition, and print both values (`Current age: 25` and `Age next year: 26`).  
+**Issue Type**: Misuse of Data Types.  
+**Notes**: `age` is declared as a `String` (`"25"`) instead of an `int`. Adding `1` and assigning it to an `int` triggers a compilation error.
